@@ -1,130 +1,24 @@
-# Support
-HaishinKit contributors have limited availability to address general support questions. I hope you will resolve it on your own.
+# HaishinKit support
 
-## 📕 Bug report.
-A good bug report must meet the following conditions. We consider a well-written bug report a valuable asset to the community and welcome submissions from everyone.
+## Where to ask
 
-* Aimed at solving the problem.
-* The following three points must be fully and precisely stated, with neither omission nor excess.
-  1. **Observed behavior**<br />What kind of issue are you experiencing? Please let us know what is happening on your end.
-  1. **Expected behavior**<br />Please tell us what behavior you expect from the program. For example, being able to watch the live stream stably, or being able to stream live content reliably. Just briefly let us know what you expect.
-  1. **Steps to reproduce**<br />Since this is a library, issues may occur depending on how it is used. It doesn't have to be 100% reproducible—please let us know how you used the API and what actions you took.
-* Written in a way understandable to a third-party maintainer
+- **Bugs:** Open a Bug Report for [Swift](https://github.com/HaishinKit/HaishinKit.swift/issues/new/choose), [Kotlin](https://github.com/HaishinKit/HaishinKit.kt/issues/new/choose), or [Dart](https://github.com/HaishinKit/HaishinKit.dart/issues/new/choose).
+- **Questions and ideas:** Use Q&A or Ideas in GitHub Discussions: [Swift](https://github.com/HaishinKit/HaishinKit.swift/discussions), [Kotlin](https://github.com/HaishinKit/HaishinKit.kt/discussions), or [Dart](https://github.com/HaishinKit/HaishinKit.dart/discussions).
+- **Paid development and private integration help:** Contact [shogo4405](https://github.com/shogo4405) with a brief description of what you need.
 
-Bug reports that fail to meet these criteria are considered your problem, not ours. Please address them independently.
+## Before opening a bug report
 
-### Response Policy
-The author will respond according to the following table:  
+- Describe what happened, what you expected, and the shortest steps to reproduce it. Try the SDK’s example app if possible and say whether the issue also occurs there. If you cannot reproduce it reliably, say when it tends to happen.
+- Include the SDK version, device and OS, and any relevant build tools. For an unreleased build, include the commit if known.
+- For streaming issues, specify whether you were publishing or playing back, the protocol, the service or server, and the audio/video codecs if known. The [Swift](https://docs.haishinkit.com/swift/latest/documentation/haishinkit/streaming-compatibility/) and [Kotlin](https://docs.haishinkit.com/kt/latest/haishinkit/index.html#streaming-compatibility) compatibility reports show tested setups and limitations.
+- Attach relevant logs or a small reproducible example. Remove stream keys, credentials, tokens, and other private data before posting.
 
-| Classification | Response |
-|:---------------|:---------|
-| **Users**       | Must provide complete and accurate information. Reports that do not meet the standards will be closed. |
-| **Contributors**| The author will ask additional questions and debug the issue to assist in resolving it. |
+If you’re not sure how to write the report, use the optional AI prompt in the Bug Report form to organize or translate your notes. Review the draft before posting and leave unknown details as unknown.
 
-<details>
-  <summary>How to Write a Good Bug Report?</summary>
+Bug reports are welcome from everyone. Maintainers may ask for more details or close a report if there is not enough information to investigate. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-### Required Standards
+## Maintainer support and releases
 
-#### 1. **Aimed at solving the problem**  
-Issues should focus on collaborative problem-solving within the community. Just as there are no bug-free programs, there are no perfect bug reports. Maintainers may ask follow-up questions, or others experiencing similar issues may provide additional details.  
-Reporters are expected to actively provide further information. While this may be tedious, please respond to questions.  
-Some people submit issues just to complain or notify others without the intent to contribute; such submissions are unwelcome and will not be recognized as valuable contributions.
+Community Discussions are open to everyone. Maintainer-led technical support is available to contributors, academic researchers, and eligible sponsors, subject to availability. See [GitHub Sponsors](https://github.com/sponsors/shogo4405) for current priority support and sponsorship benefits.
 
-#### 2. **Concise documentation of the three key elements: ① Observed behavior, ② Expected behavior, ③ Steps to reproduce**  
-
-Every bug report must include these three elements. Missing any of them makes it difficult for maintainers to understand and resolve the issue. Templates include these items; ensure you fill them out. Missing information reduces the likelihood of resolution.
-
-##### ① **Observed Behavior**  
-Explain what happened. Saying "It doesn't work" is vague. Specify whether it crashes, doesn't play, or exhibits some other issue.  
-
-##### ② **Expected Behavior**  
-Clearly state what you expect to happen. Avoid writing only logical negations of the observed behavior, such as "It shouldn't crash." Describe your actual expectation.  
-For example:  
-
-```plaintext
-You: I reported a bug. Expecting it not to crash during live playback! Please fix.  
-Me: I've fixed it.  
-You: It's still not working.  
-Me: It shouldn't crash, right?  
-You: I can't even play the video.  
-Me: Ah, the codec isn't supported at the OS level. It's a limitation.  
-You: What!?  
-Me: You should’ve mentioned that from the start.  
-```
-
-##### ③ Steps to Reproduce
-
-HaishinKit is a library, and there are various ways to use it. Issues may arise depending on how it is utilized.
-
-When reporting a bug, please specify the actions you took, the settings you used, and provide the minimal steps and code necessary to reproduce the issue. If reproducing the issue is difficult, it will likely remain unresolved. Even if the end-user environment lacks sufficient information to provide 100% reproducible steps, avoid omitting this section entirely. Instead, describe any tendencies or patterns you observed that might help identify the problem.
-
-#### 3. Write Clearly for Third-Party Maintainers
-
-Make sure your report is easy to understand for third-party maintainers. Avoid using internal jargon or ambiguous terms, such as "streaming," which can be interpreted as either broadcasting or viewing. HaishinKit is often used in corporate settings, so have a colleague review your report from the perspective of whether it is clear to an outsider before submitting it.
-
-### Examples of Bug Reports
-
-Below are examples of past bug reports, along with explanations of what makes a good report.
-
-#### 📝 [Missing required module 'SwiftPMSupport'](https://github.com/shogo4405/HaishinKit.swift/issues/1502)
-
-This issue lacked the "steps to reproduce," which made it difficult to address and led to it being closed after no further details were provided. It was disappointing to see that effective communication for problem-solving was not achieved.
-
-- The author requested reproducible steps but did not receive a useful response.
-- Some users chimed in, claiming to have the same problem, but their input added noise without providing new information.
-- Suggestions for workarounds were made, but since the root cause was unknown, they could not be confidently adopted.
-- A flood of comments from individuals not usually involved in discussions led to increased mistrust. It would have been preferable for colleagues to discuss these issues privately within their teams.
-
-##### Feedback
-| Aspect          | Does                                            | Don't                                      |
-|------------------|------------------------------------------------|-------------------------------------------|
-| **Observed Behavior** | A build error occurs.                         | A build error occurs.                     |
-| **Expected Behavior** | The code compiles and the app launches successfully. | The app starts normally.                  |
-| **Steps to Reproduce** | 1. Launch Xcode 16.X.<br>2. Create a new project.<br>3. Add Package Dependencies to the project.<br>4. Run the build. | Simply provide the `Package.swift` code. |
-
-Even with the above steps, the exact reproduction method remains unclear.
-
-#### 📝 [Crashing after few seconds](https://github.com/shogo4405/HaishinKit.swift/issues/1639)
-
-This report was closed due to its lack of clarity for third parties. Comments from apparent colleagues were also insufficient, as they described the issue without addressing the author's questions about reproducibility, leaving dissatisfaction.
-
-- The term "streaming" was ambiguous—whether it referred to broadcasting or viewing was unclear, though the latter was assumed.
-- It was unclear whether the issue involved RTMP or SRT.
-- For playback issues, information about the broadcasting side (e.g., video codec, audio codec) was missing.
-- It was uncertain whether the code was user-written or from a test suite.
-- The logs were poorly formatted and difficult to read.
-
-##### Feedback
-| Aspect          | Does                                            | Don't                                      |
-|------------------|------------------------------------------------|-------------------------------------------|
-| **Observed Behavior** | A crash occurs when viewing a live stream via SRT. | Streaming results in a crash.             |
-| **Expected Behavior** | The live stream continues without crashing. | The app does not crash.                   |
-| **Steps to Reproduce** | **Prerequisites:**<br>The server uses XXX.<br>The broadcaster uses OBS, streaming H.264 video and Opus audio.<br><br>**Steps:**<br>1. Launch the sample app (iOS).<br>2. Navigate to the viewing tab.<br>3. Tap the "View" button. | A crash occurs after a few seconds of streaming. |
-
-### Examples of Unacceptable Behavior
-
-Strict adherence to the code of conduct will be enforced in these cases.
-
-#### 📝 [timestamp is error, when has B frame](https://github.com/shogo4405/HaishinKit.swift/issues/1551)  
-#### 📝 [timestamp is not increase!](https://github.com/shogo4405/HaishinKit.swift/issues/1550)  
-#### 📝 [frame type is error](https://github.com/shogo4405/HaishinKit.swift/issues/1549)
-
-These reports lacked sufficient details for "Observed Behavior," "Expected Behavior," and "Steps to Reproduce." They also failed to consider clarity for third-party understanding and were subsequently closed. The following actions were deemed unacceptable, resulting in the authors being blocked:
-
-- Spamming identical content across multiple issues.
-- Using abusive language towards others.
-</details>
-
-## ✍️ Frequently Asked Questions and Answers
-### When will the next release be?
-We only provide this information to GitHub sponsors and some contributors. Releases are made once a certain number of PRs have accumulated. In urgent cases, we can release for a fee of 300 USD.
-
-### Does this feature exist?
-We only provide this information to GitHub sponsors and some contributors. The main features are listed in the README.md. We also offer a sample app. Please try it out and judge for yourself.
-
-### Is there a plan to implement this feature?
-We only provide this information to GitHub sponsors and some contributors. This is an individually developed OSS, so the development pace is not fast. Even if I say it will be implemented, it could take a year or six months, so it's better to assume there are no plans to implement it.
-
-### Can you implement this feature?
-Please request it as a suggestion in the Ideas section of the GitHub Discussion. If I find the feature to be beneficial, I may implement it. Additionally, I do accept paid development requests.
+Follow the SDK’s Releases page for published updates. We don’t commit to individual release dates or offer expedited releases.
