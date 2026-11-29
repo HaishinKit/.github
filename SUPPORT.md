@@ -13,6 +13,8 @@
 - For streaming issues, specify whether you were publishing or playing back, the protocol, the service or server, and the audio/video codecs if known. The [Swift](https://docs.haishinkit.com/swift/latest/documentation/haishinkit/streaming-compatibility/) and [Kotlin](https://docs.haishinkit.com/kt/latest/haishinkit/index.html#streaming-compatibility) compatibility reports show tested setups and limitations.
 - Attach relevant logs or a small reproducible example. Remove stream keys, credentials, tokens, and other private data before posting.
 
+If you’re not sure how to write the report, use the optional AI prompt in the Bug Report form to organize or translate your notes. Review the draft before posting and leave unknown details as unknown.
+
 Bug reports are welcome from everyone. Maintainers may ask for more details or close a report if there is not enough information to investigate. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Maintainer support and releases
