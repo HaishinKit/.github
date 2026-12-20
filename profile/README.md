@@ -10,6 +10,7 @@ Open-source SDKs for building live streaming apps. Capture video and audio, comp
 | --- | --- | --- |
 | iOS, macOS, tvOS, visionOS | [HaishinKit.swift](https://github.com/HaishinKit/HaishinKit.swift) | [Setup and examples](https://github.com/HaishinKit/HaishinKit.swift#readme) · [Releases](https://github.com/HaishinKit/HaishinKit.swift/releases) |
 | Android | [HaishinKit.kt](https://github.com/HaishinKit/HaishinKit.kt) | [Setup and examples](https://github.com/HaishinKit/HaishinKit.kt#readme) · [Releases](https://github.com/HaishinKit/HaishinKit.kt/releases) |
+| Windows, Linux, macOS (.NET) | [HaishinKit.net](https://github.com/HaishinKit/HaishinKit.net) | [Setup and examples](https://github.com/HaishinKit/HaishinKit.net#readme) · [NuGet](https://www.nuget.org/packages/HaishinKit/) · [Releases](https://github.com/HaishinKit/HaishinKit.net/releases) |
 | Flutter | [HaishinKit.dart](https://github.com/HaishinKit/HaishinKit.dart) | [Setup and examples](https://github.com/HaishinKit/HaishinKit.dart#readme) · [Releases](https://github.com/HaishinKit/HaishinKit.dart/releases) |
 
 Supported protocols and features vary by SDK. Check the SDK’s README before choosing a streaming setup.
@@ -38,6 +39,7 @@ HaishinKitは、カメラとマイクから映像・音声を取り込み、文�
 
 - **Appleプラットフォーム**：[HaishinKit.swift](https://github.com/HaishinKit/HaishinKit.swift)
 - **Android**：[HaishinKit.kt](https://github.com/HaishinKit/HaishinKit.kt)
+- **.NET（Windows・Linux・macOS）** [HaishinKit.net](https://github.com/HaishinKit/HaishinKit.net)（[NuGet](https://www.nuget.org/packages/HaishinKit/)）
 - **Flutter**：[HaishinKit.dart](https://github.com/HaishinKit/HaishinKit.dart)
 
 導入手順、サンプル、対応プロトコルは各SDKのREADMEをご覧ください。[公式サイト](https://haishinkit.com/)と[ドキュメント](https://docs.haishinkit.com/)もあります。
